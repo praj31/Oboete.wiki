@@ -1,5 +1,84 @@
 ## Alarm
+## **POST loadAlarmListeners**
 
+Input Parameter(s)
+- None
+
+Operation(s)
+
+- Adds event listeners for 'OnNotificationDismissed' and 'OnNotificationOpened' events
+- Logs a message to the console when the events are triggered
+- Stops the alarm sound when the events are triggered
+
+Artifact(s) Produced
+- None
+
+Output Parameter(s)
+- None
+
+**POST setupAlarms**
+
+Input Parameters:
+
+- title (string): The title of the alarm reminder
+- date (string): The date and time of the first alarm in format 'YYYY-MM-DD hh:mm A'
+- interval (number): The interval between alarm repeats in minutes
+- repeat (number): The number of times the alarm should repeat
+- selectedSound (string): The name of the sound to play when the alarm goes off
+
+Output Parameters:
+
+- success (boolean): A boolean indicating whether the alarms were successfully scheduled
+- alarms (Array): An array of strings representing the IDs of the scheduled alarms
+
+Artifacts Produced:
+
+- alarms (Array): An array of strings representing the IDs of the scheduled alarms
+
+Operations:
+
+- If interval is 0, set repeat to 0 to prevent repeated alarms from being scheduled
+Loop through each repeat and call schedulePushNotification to schedule the alarm
+Push the ID of each scheduled alarm to the alarms array
+- If an error is caught, cancel any scheduled alarms and return an empty array
+
+**Example:**
+
+Input:
+
+- title: "Appointment"
+- date: "2023-04-15 10:30 AM"
+- interval: 5
+- repeat: 3
+- selectedSound: "sound1.mp3"
+
+Output:
+
+- success: true
+- alarms: ["1", "2", "3"]
+
+Artifacts:
+
+- alarms: ["1", "2", "3"]
+
+Note: The actual IDs of the scheduled alarms may differ from the example output.
+
+## **POST checkAlarmValidity**
+It checks the validity of the alarm based on the provided date, interval, and repeat values. It returns a boolean value indicating whether the alarm is valid or not. The alarm is considered valid if the current date and time is less than or equal to the date and time of the last occurrence of the alarm.
+
+Input Parameters:
+
+- date (string): A string representing the date and time of the first occurrence of the alarm in the format "YYYY-MM-DD HH:mm A".
+- interval (number): A number representing the interval in minutes between consecutive occurrences of the alarm.
+- repeat (number): A number representing the number of times the alarm should repeat after the initial occurrence. A value of 0 means the alarm should only occur once.
+
+Output:
+Returns a boolean value indicating whether the alarm is valid or not.
+
+
+Artifacts Produced:
+
+None.
 
 ## Storage
 
