@@ -61,3 +61,30 @@ If the key does not exist in AsyncStorage:
 none
 ```
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+**GET getAllKeys**
+
+Input Parameter(s)
+- None
+
+Operation(s)
+- Retrieves all keys from AsyncStorage.
+
+Artifact(s) Produced
+```
+none
+```
+
+Output Parameter(s)
+
+Returns an array of strings representing all the keys in AsyncStorage. If there are no keys, an empty array is returned.
+
+```
+[
+  key1: string,
+  key2: string,
+  ...
+]
+```
+Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
