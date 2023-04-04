@@ -93,6 +93,7 @@ None.
 Input Parameter(s):
 
 - id (string): ID of the reminder to be deleted
+
 Output Parameter(s):
 - None
 
