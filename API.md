@@ -83,6 +83,31 @@ Artifacts Produced:
 
 None.
 
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+### **POST deleteAlarms**
+
+Input Parameter(s):
+
+id (string): ID of the reminder to be deleted
+Output Parameter(s):
+None
+
+Artifact(s) Produced:
+None
+
+Operation(s):
+
+- Retrieve the reminder using getData function with the input id
+- Get the list of alarms from the reminder
+- Loop through the alarms and cancel each scheduled push notification using cancelScheduledPushNotification function
+- The reminder is now deleted and the alarms are canceled. No output parameter is returned as the function is only responsible for deleting the alarms.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Storage
 
 ### **POST storeData**
