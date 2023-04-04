@@ -62,8 +62,10 @@ Artifacts:
 - alarms: ["1", "2", "3"]
 
 Note: The actual IDs of the scheduled alarms may differ from the example output.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-###**POST checkAlarmValidity**
+
+### **POST checkAlarmValidity**
 It checks the validity of the alarm based on the provided date, interval, and repeat values. It returns a boolean value indicating whether the alarm is valid or not. The alarm is considered valid if the current date and time is less than or equal to the date and time of the last occurrence of the alarm.
 
 Input Parameters:
@@ -82,7 +84,7 @@ None.
 
 ## Storage
 
-**POST storeData**
+### **POST storeData**
 
 Input Parameter(s)
 - value: Reminder
@@ -115,7 +117,7 @@ Output Parameter(s)
 ```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET getData**
+### **GET getData**
 
 Input Parameter(s)
 - key: string - key of the reminder object to retrieve
@@ -148,7 +150,7 @@ none
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET getAllKeys**
+### **GET getAllKeys**
 
 Retrieves all keys from AsyncStorage.
 
@@ -174,7 +176,7 @@ Returns an array of strings representing all the keys in AsyncStorage. If there 
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET getAllToday**
+### **GET getAllToday**
 
 Retrieves all reminder keys for the current date from AsyncStorage.
 
@@ -205,7 +207,7 @@ Output Parameter(s)
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET getAllUpcoming**
+### **GET getAllUpcoming**
 
 Retrieves all reminder keys for future dates from AsyncStorage.
 
@@ -238,7 +240,7 @@ Output Parameter(s)
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET getAllMeta**
+### **GET getAllMeta**
 
 Retrieves all reminder keys for future dates from AsyncStorage.
 
@@ -277,7 +279,7 @@ Output Parameter(s)
 ```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**GET clearAll**
+### **GET clearAll**
 
 Clears all data from AsyncStorage and cancels all scheduled alarms using ReactNativeAN.
 
@@ -304,7 +306,7 @@ Output Parameter(s)
 Note: The function does not return anything, but it can throw an error during the clearing of data or the canceling of alarms.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**DELETE removeKey**
+### **DELETE removeKey**
 
 Removes a key-value pair from AsyncStorage.
 
