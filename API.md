@@ -1,5 +1,5 @@
 ## Alarm
-## **POST loadAlarmListeners**
+###**POST loadAlarmListeners**
 
 Input Parameter(s)
 - None
@@ -63,7 +63,7 @@ Artifacts:
 
 Note: The actual IDs of the scheduled alarms may differ from the example output.
 
-## **POST checkAlarmValidity**
+###**POST checkAlarmValidity**
 It checks the validity of the alarm based on the provided date, interval, and repeat values. It returns a boolean value indicating whether the alarm is valid or not. The alarm is considered valid if the current date and time is less than or equal to the date and time of the last occurrence of the alarm.
 
 Input Parameters:
