@@ -1,4 +1,4 @@
-### Reminder
+Reminder
 
 | Property | Datatype | Purpose | Example | Required | Default | Constraint |  
 |----------|----------|---------|---------|----------|---------|------------|
