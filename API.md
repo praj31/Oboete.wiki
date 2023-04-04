@@ -1,15 +1,15 @@
 ## Storage
 
-POST storeData
+**POST storeData**
 
-Input Parameters
+Input Parameter(s)
 - value: Reminder
 
-Operations
+Operation(s)
 - Adds a property key (uuid.v4)
 - Augments key to be key + "_" + date
 
-Produced
+Artifact(s) Produced
 ```
 {
   key: string
@@ -21,7 +21,7 @@ Produced
 ```
 
 
-Output Parameters
+Output Parameter(s)
 ```
 {
   success: boolean
