@@ -1,4 +1,6 @@
-Reminder
+## Reminder
+
+Used to store the data of an event. The event data is added from the Add Reminder screen and modified on the Edit Reminder screen. The List Reminder screen consumes this data to display the event's details.
 
 | Property | Datatype | Purpose | Example | Required | Default | Constraint |  
 |----------|----------|---------|---------|----------|---------|------------|
