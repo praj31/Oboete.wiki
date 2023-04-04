@@ -20,8 +20,6 @@ Artifact(s) Produced
   alarms: Array[number]
   note: string
   alarmType: string,
-  
-
 }
 ```
 
