@@ -1,6 +1,6 @@
 ## Storage
 
-### POST storeData
+POST storeData
 
 Input Parameters
 - value: Reminder
