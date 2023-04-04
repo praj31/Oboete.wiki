@@ -12,11 +12,16 @@ Operation(s)
 Artifact(s) Produced
 ```
 {
-  key: string
   datetime: string
   title: string
+  interval: String
+  repeat: String
+  sound_name: String
+  alarms: Array[number]
   note: string
-  alarmType: string
+  alarmType: string,
+  
+
 }
 ```
 
@@ -149,6 +154,7 @@ Output Parameter(s)
   ...
 ]
 ```
+
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 **GET getAllMeta**
@@ -188,3 +194,30 @@ Output Parameter(s)
   ...
 ]
 ```
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+**GET clearAll**
+
+Clears all data from AsyncStorage and cancels all scheduled alarms using ReactNativeAN.
+
+
+Input Parameter(s)
+- None
+
+Operation(s)
+- Retrieves all scheduled alarms using the ReactNativeAN.getScheduledAlarms function and stores the result in allAlarmData.
+- Iterates over all alarms in allAlarmData using the map function and cancels them using the ReactNativeAN.deleteAlarm function.
+- Clears all data from AsyncStorage using the AsyncStorage.clear function.
+
+
+Artifact(s) Produced
+```
+None
+```
+
+Output Parameter(s)
+
+- None
+
+```
+Note: The function does not return anything, but it can throw an error during the clearing of data or the canceling of alarms.
