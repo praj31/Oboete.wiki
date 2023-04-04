@@ -92,12 +92,12 @@ None.
 
 Input Parameter(s):
 
-id (string): ID of the reminder to be deleted
+- id (string): ID of the reminder to be deleted
 Output Parameter(s):
-None
+- None
 
 Artifact(s) Produced:
-None
+- None
 
 Operation(s):
 
