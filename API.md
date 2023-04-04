@@ -65,11 +65,10 @@ Note: The output parameter is returned as a Promise since the AsyncStorage opera
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 **GET getAllKeys**
 
+Retrieves all keys from AsyncStorage.
+
 Input Parameter(s)
 - None
-
-Operation(s)
-- Retrieves all keys from AsyncStorage.
 
 Artifact(s) Produced
 ```
@@ -79,6 +78,36 @@ none
 Output Parameter(s)
 
 Returns an array of strings representing all the keys in AsyncStorage. If there are no keys, an empty array is returned.
+
+```
+[
+  key1: string,
+  key2: string,
+  ...
+]
+```
+Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+**GET getAllToday**
+
+Retrieves all reminder keys for the current date from AsyncStorage.
+
+Input Parameter(s)
+- None
+
+Operation(s)
+- Retrieves all keys from AsyncStorage using the getAllKeys function.
+- Filters the keys based on the current date using moment().format('YYYY-MM-DD').
+- Retrieves the data for the filtered keys using AsyncStorage.multiGet.
+- Maps over the data and pushes the keys of the reminders that have a date equal to the current date and whose alarm type is not 'Meta' to todayData.
+
+
+Artifact(s) Produced
+- todayData (Array): An array of strings representing the keys of the reminders that have a date equal to the current date and whose alarm type is not 'Meta'.
+
+Output Parameter(s)
+Returns an array of strings representing all the keys in AsyncStorage that have a date equal to the current date and whose alarm type is not 'Meta'. If there are no such keys, an empty array is returned.
 
 ```
 [
