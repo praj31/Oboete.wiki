@@ -28,3 +28,37 @@ Output Parameter(s)
   key: string
 }
 ```
+
+
+
+GET getData
+
+Input Parameter(s)
+
+key: string - key of the reminder object to retrieve
+
+Operation(s)
+
+Retrieves the reminder object from AsyncStorage using the provided key
+
+Artifact(s) Produced
+
+none
+
+Output Parameter(s)
+
+If the key exists in AsyncStorage:
+
+{
+key: string
+datetime: string
+title: string
+note: string
+alarmType: string
+}
+
+If the key does not exist in AsyncStorage:
+
+null
+
+Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous.
