@@ -61,7 +61,8 @@ Artifacts:
 
 - alarms: ["1", "2", "3"]
 
-Note: The actual IDs of the scheduled alarms may differ from the example output.
+ Note: The actual IDs of the scheduled alarms may differ from the example output.
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
