@@ -218,7 +218,7 @@ Output Parameter(s)
 
 - None
 
-```
+
 Note: The function does not return anything, but it can throw an error during the clearing of data or the canceling of alarms.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
