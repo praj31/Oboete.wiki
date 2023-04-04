@@ -107,7 +107,8 @@ Artifact(s) Produced
 - todayData (Array): An array of strings representing the keys of the reminders that have a date equal to the current date and whose alarm type is not 'Meta'.
 
 Output Parameter(s)
-Returns an array of strings representing all the keys in AsyncStorage that have a date equal to the current date and whose alarm type is not 'Meta'. If there are no such keys, an empty array is returned.
+
+- Returns an array of strings representing all the keys in AsyncStorage that have a date equal to the current date and whose alarm type is not 'Meta'. If there are no such keys, an empty array is returned.
 
 ```
 [
