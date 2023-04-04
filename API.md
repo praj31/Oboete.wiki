@@ -243,4 +243,4 @@ Output Parameter(s)
 
 - Returns a boolean value indicating whether the removal of data was successful. Returns true if successful, false otherwise.
 
-```
+
