@@ -154,6 +154,8 @@ Output Parameter(s)
 ```
 
 Note: The output parameter is returned as a Promise since the AsyncStorage operation is asynchronous. If there is an error during the retrieval of keys, the function returns null.
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 **GET getAllMeta**
 
@@ -219,3 +221,27 @@ Output Parameter(s)
 
 ```
 Note: The function does not return anything, but it can throw an error during the clearing of data or the canceling of alarms.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+**DELETE removeKey**
+
+Removes a key-value pair from AsyncStorage.
+
+Input Parameter(s)
+- key (String): The key of the data to be removed from AsyncStorage.
+
+Operation(s)
+- Attempts to remove the data from AsyncStorage using the AsyncStorage.removeItem function.
+- If the removal is successful, the function returns true. If there is an error, the function returns false.
+
+
+Artifact(s) Produced
+```
+None
+```
+
+Output Parameter(s)
+
+- Returns a boolean value indicating whether the removal of data was successful. Returns true if successful, false otherwise.
+
+```
