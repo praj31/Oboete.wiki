@@ -1,6 +1,5 @@
 ## English
 ### **Object Name: AddReminder**
-{
   newReminder: 'New Event',
   eventTitle: 'Event Title',
   eventDescription: 'Event Description (optional)',
@@ -14,11 +13,9 @@
   oneTime: 'One-time',
   oneTimeDescription: 'Reminder which does not repeat regularly',
   meta: 'Meta',
-  metaDescription:
-    'Reminder whose purpose is to remind you about adding reminders',
+  metaDescription:'Reminder whose purpose is to remind you about adding reminders',
   add: 'Add',
   cancel: 'Cancel',
-
   pastTimeAlert: 'Cannot choose current or past time!',
   alarmConflictAlert:
     'The alarm(s) you are trying to set is/are already set for another reminder or are of a time in past. Please check.',
