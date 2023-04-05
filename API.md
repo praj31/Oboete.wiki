@@ -13,10 +13,41 @@ Operation(s)
 - setAlarm data function for scheduling the alarm by entering all the data
 
 Artifact(s) Produced
-- None
+- reminderMessage: saving a custom message or a default one if there are no repetitions
 
 Output Parameter(s)
 - setAlarmData (object): An object containing new alarm values.
+
+### **POST cancelScheduledPushNotification**
+Input Parameter(s)
+- id (string): The id of the alarm reminder to delete
+
+Operation(s)
+
+- deleting the alarm with the id.
+
+
+Artifact(s)
+- None
+
+Output Parameter(s)
+- None
+
+### **POST checkNotificationPermissionFunc **
+Input Parameter(s)
+- None
+
+Operation(s)
+
+- Checks for the notification permission on the phone
+
+
+Artifact(s)
+- notificationAccess: saves the status of the permission given.
+
+Output Parameter(s)
+- returns notificationAccess(boolean)
+
 
 ## Alarm
 ### **POST loadAlarmListeners**
