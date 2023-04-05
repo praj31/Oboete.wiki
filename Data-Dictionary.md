@@ -11,3 +11,4 @@ Used to store the data of an event. The event data is added from the Add Reminde
 | interval | number | time interval in minutes at which the alarms will ring | 10 | true | 0 | up to 60 |
 | repeat | number | frequency of alarms  (pre-snooze) | 3 | true | 0 | up to 10 |
 | alarmType | string | the type of the alarm ["One-time" or "Meta"] | One-time | true | One-time | can only select one of the two options |
+| alarmSound| string | the type of the sound of alarm | Sound1.mp3 | true | Sound1.mp3 | can only select one of the given options |
