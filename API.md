@@ -33,7 +33,7 @@ Artifact(s)
 Output Parameter(s)
 - None
 
-### **POST checkNotificationPermissionFunc **
+### **POST checkNotificationPermissionFunc**
 Input Parameter(s)
 - None
 
