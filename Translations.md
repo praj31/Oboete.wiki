@@ -23,14 +23,11 @@
     'The alarm(s) you are trying to set is/are already set for another reminder or are of a time in past. Please check.',
   reminderAddedAlert: 'Reminder added!',
   allFieldError: 'Please fill all the fields!',
-
   editReminder: 'Edit Reminder',
   update: 'Update',
   reminderModifiedAlert: 'Reminder Modified!',
-
   chooseInterval: 'Choose Interval',
   customInterval: 'Custom (max 60)',
-
   chooseFrequency: 'Choose Frequency',
   customRepeat: 'Custom (max 10)',
 };
@@ -54,24 +51,18 @@
   reminderAdded: 'Reminder Added!',
   reminderDeleted: 'Reminder deleted!',
   reminderModified: 'Reminder Modified!',
-
   gentleReminder: 'A gentle reminder 🔔',
   reminderWithMinute1: 'Your event is in',
-
   selectSound: 'Select Sound :',
   save: 'Save',
   cancel: 'Cancel',
-
   changeLanguage: 'Change Language',
-
   today: 'Today',
   upcoming: 'Upcoming',
   addReminder: 'New Event',
   add: 'Add',
-
   settings: 'Settings',
   archive: 'Archive',
-
   success: 'Success',
   error: 'Error',
   warning: 'Warning',
@@ -152,30 +143,24 @@
   interval: 'Intervalle (en minutes)',
   alarmType: 'Type de rappel',
   alarmSound: "Bruit d'alarme",
-
   repeat: 'Répéter',
   selectAlarmType: 'Sélectionnez un type de rappel',
   oneTime: 'Une fois',
   oneTimeDescription: 'Rappel qui ne se répète pas régulièrement',
   meta: 'Méta',
   metaDescription: "Rappel dont le but est de vous rappeler l'ajout de rappels",
-
   add: 'Ajouter',
   cancel: 'Annuler',
-
   pastTimeAlert: "Impossible de choisir l'heure actuelle ou passée !",
   alarmConflictAlert:
     "La ou les alarmes que vous essayez de régler sont déjà réglées pour un autre rappel ou sont d'une heure passée. Vérifiez s'il vous plaît.",
   reminderAddedAlert: 'Rappel ajouté !',
   allFieldError: 'Veuillez remplir tous les champs !',
-
   editReminder: 'Modifier le rappel',
   update: 'Mise à jour',
   reminderModifiedAlert: 'Rappel modifié !',
-
   chooseInterval: "Choisissez l'intervalle",
   customInterval: 'Personnalisé (max 60)',
-
   chooseFrequency: 'Choisissez la fréquence',
   customRepeat: 'Personnalisé (max 10)',
 };
@@ -199,24 +184,18 @@
   reminderAdded: 'Rappel ajouté !',
   reminderDeleted: 'Rappel supprimé !',
   reminderModified: 'Rappel modifié !',
-
   gentleReminder: 'Un gentil rappel 🔔',
   reminderWithMinute: 'Votre événement est dans',
-
   selectSound: 'Sélectionnez Son :',
   save: 'Sauvegarder',
   cancel: 'Annuler',
-
   changeLanguage: 'Changer de langue',
-
   today: "Aujourd'hui",
   upcoming: 'A venir',
   addReminder: 'Nouvel évènement',
   add: 'Ajouter',
-
   settings: 'Paramètres',
   archive: 'Archive',
-
   success: 'Succès',
   error: 'Erreur',
   warning: 'Avertissement',
@@ -242,7 +221,6 @@
   noEventsToday: "Pas d'événements",
   upcoming: 'A venir',
   noEventsUpcoming: "Pas d'événements",
-
   eventsDueToday: "éévénement(s) prévu(s) aujourd'hui.",
   eventsDue: 'événement(s) prévu(s).',
   reminderAboutReminder: 'Rappels sur le rappel.',
