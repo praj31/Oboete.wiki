@@ -1,5 +1,7 @@
 ## English
 ### **Object Name: AddReminder**
+```
+{
   newReminder: 'New Event',
   eventTitle: 'Event Title',
   eventDescription: 'Event Description (optional)',
@@ -32,5 +34,6 @@
   chooseFrequency: 'Choose Frequency',
   customRepeat: 'Custom (max 10)',
 };
+```
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
