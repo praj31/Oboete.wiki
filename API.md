@@ -18,6 +18,9 @@ Artifact(s) Produced
 Output Parameter(s)
 - setAlarmData (object): An object containing new alarm values.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ### **POST cancelScheduledPushNotification**
 Input Parameter(s)
 - id (string): The id of the alarm reminder to delete
@@ -32,6 +35,10 @@ Artifact(s)
 
 Output Parameter(s)
 - None
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 ### **POST checkNotificationPermissionFunc**
 Input Parameter(s)
