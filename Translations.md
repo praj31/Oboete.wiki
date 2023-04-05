@@ -79,6 +79,66 @@
 };
 ```
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: Greetings**
+```
+{
+  goodMorning: 'Good Morning.',
+  goodAfternoon: 'Good Afternoon.',
+  goodEvening: 'Good Evening.',
+  goodNight: 'Good Night.',
+  hiThere: 'Hi, there.',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: HomeScreen**
+```
+{
+  today: 'Today',
+  noEventsToday: 'No events',
+  upcoming: 'Upcoming',
+  noEventsUpcoming: 'No events',
+  eventsDueToday: 'event(s) due today.',
+  eventsDue: 'event(s) due.',
+  reminderAboutReminder: 'Reminders about reminder.',
+}
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: LanguageSelectionScreen**
+```
+{
+  en: 'English',
+  fr: 'French',
+  title: 'Hello!,\nChoose your language',
+  save: 'Save',
+  cancel: 'Cancel',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: ListReminder**
+```
+{
+  reminderDetail: 'Reminder Detail',
+  title: 'Title',
+  date: 'Date',
+  time: 'Time',
+  interval: 'Interval',
+  repeat: 'Repeat',
+  alarms: 'Alarms',
+  delete: 'Delete',
+  edit: 'Edit',
+  alarmSound: 'Alarm Sound',
+  alarmType: 'Reminder Type',
+  description: 'Description',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: SearchScreen**
+```
+{
+  placeholder: 'Search a reminder by title or description',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## French
 ### **Object Name: AddReminder**
@@ -161,6 +221,85 @@
   error: 'Erreur',
   warning: 'Avertissement',
   close: 'Fermer',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: Greetings**
+```
+{
+  goodMorning: 'Bonjour.',
+  goodAfternoon: 'Bon après-midi.',
+  goodEvening: 'Bonne soirée.',
+  goodNight: 'Bonne nuit.',
+  hiThere: 'Bonjour à tous.',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: HomeScreen**
+```
+{
+  today: "Aujourd'hui",
+  noEventsToday: "Pas d'événements",
+  upcoming: 'A venir',
+  noEventsUpcoming: "Pas d'événements",
+
+  eventsDueToday: "éévénement(s) prévu(s) aujourd'hui.",
+  eventsDue: 'événement(s) prévu(s).',
+  reminderAboutReminder: 'Rappels sur le rappel.',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: LanguageSelectionScreen**
+```
+{
+  en: 'Anglaise',
+  fr: 'Français',
+  title: 'Bonjour!,\nChoisissez votre langue',
+  save: 'Sauvegarder',
+  cancel: 'Annuler',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: ListReminder**
+```
+{
+  reminderDetail: 'Reminder Detail',
+  title: 'Title',
+  date: 'Date',
+  time: 'Time',
+  interval: 'Interval',
+  repeat: 'Repeat',
+  alarms: 'Alarms',
+  delete: 'Delete',
+  edit: 'Edit',
+  alarmSound: 'Alarm Sound',
+  alarmType: 'Reminder Type',
+  description: 'Description',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: ListReminder**
+```
+{
+  reminderDetail: 'Détail du rappel',
+  title: 'Titre',
+  date: 'Date',
+  time: 'Temps',
+  interval: 'Intervalle (en minutes)',
+  repeat: 'Répéter',
+  alarms: 'Alarmes',
+  delete: 'Supprimer',
+  edit: 'Modifier',
+  alarmSound: "Bruit d'alarme",
+  alarmType: 'Type de rappel',
+  description: 'Description',
+};
+```
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### **Object Name: SearchScreen**
+```
+{
+  placeholder: 'Rechercher un rappel par titre ou description',
 };
 ```
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
