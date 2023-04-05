@@ -1,3 +1,23 @@
+## Notification
+### **POST schedulePushNotification**
+Input Parameter(s)
+- title (string): The title of the alarm reminder
+- minutes (string): The minutes of the alarm
+- date (string): The date of the alarm in YYYY-MM-DD format
+- selectedSound (string): The sound of the reminder or if not selected then it will assign default
+
+Operation(s)
+
+- making a trigger variable and eliminating seconds and milliseconds
+- alDate will save parsed date value of trigger variable
+- setAlarm data function for scheduling the alarm by entering all the data
+
+Artifact(s) Produced
+- None
+
+Output Parameter(s)
+- setAlarmData (object): An object containing new alarm values.
+
 ## Alarm
 ### **POST loadAlarmListeners**
 
