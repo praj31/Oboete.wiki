@@ -160,6 +160,48 @@ Operation(s):
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+
+
+### **POST updateAlarms**
+
+Input Parameter(s):
+
+- title: string
+- date: string (ISO 8601 format)
+- interval: number (minutes)
+- repeat: number
+- id: string
+- selectedSound: string
+
+
+Operation(s):
+
+- Deletes existing alarms associated with the given ID
+- Removes the ID key from storage
+- Schedules new alarms based on the input parameters
+- Returns an array of alarm IDs
+
+
+Artifact(s) Produced:
+
+```
+{
+  alarms: Array[string]
+}
+```
+
+Output Parameter(s):
+
+```
+{
+  success: boolean,
+  message: string
+}
+```
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Storage
 
 ### **POST storeData**
