@@ -1,6 +1,7 @@
 ## English
 ### **Object Name: AddReminder**
-newReminder: 'New Event',
+{
+  newReminder: 'New Event',
   eventTitle: 'Event Title',
   eventDescription: 'Event Description (optional)',
   eventDate: 'Event Date',
