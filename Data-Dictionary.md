@@ -26,8 +26,8 @@ title | string | the title of the notification | Forgetting something? | true | 
 message | string | the message of the notification | Write it in app ! | true | N/A | up to 140 characters
 date | Date | the date and time to display the notification | new Date(Date.now() + 3 * 60 * 60 * 1000) | true | N/A | future date and time only
 allowWhileIdle | boolean | whether to show the notification even if the device is in idle mode | false | false | false | N/A
-repeatType | string | the type of repetition for the notification | hour | true | N/A | hour, minute, or day
-repeatTime | number | the frequency of repetition for the notification | 3 | true | N/A | positive integer
+repeatType | string | the type of repetition for the notification | hour | false | N/A | hour, minute, or day
+repeatTime | number | the frequency of repetition for the notification | 3 | false | N/A | positive integer
 
 
 
