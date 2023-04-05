@@ -1,3 +1,59 @@
+## Toast
+### **Function Name: displayToast**
+
+Input Parameters:
+
+- type: string (possible values: 'success', 'error', 'warn')
+- title: string
+- description: string
+- Output: None (displays a toast message on the screen)
+
+Function Description: 
+- This function takes in three parameters - type, title, and description - and displays a toast message on the screen based on the type parameter.
+
+Artifacts Produced:
+
+Toast message displayed on the screen with the following properties:
+- type: type of alert (SUCCESS, DANGER, WARNING)
+- title: title of the toast message
+- textBody: description of the toast message
+- autoClose: duration in milliseconds for the toast message to automatically close
+Example Usage:
+```
+displayToast('success', 'Success!', 'Your reminder has been updated.');
+```
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### **Function Name: displayAlert**
+Input Parameters:
+
+- type: string (possible values: 'success', 'error', 'warn')
+- title: string
+- description: string
+- close: string (label for the close button)
+- Output: None (displays an alert dialog on the screen)
+
+Function Description:
+
+- This function takes in four parameters - type, title, description, and close - and displays an alert dialog on the screen based on the type parameter.
+
+Artifacts Produced:
+
+Alert dialog displayed on the screen with the following properties:
+
+- type: type of alert (SUCCESS, DANGER, WARNING)
+- title: title of the alert dialog
+- textBody: description of the alert dialog
+- button: label for the close button
+
+Example Usage:
+```
+displayAlert('error', 'Error!', 'Something went wrong.', 'Close');
+```
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Notification
 ### **POST schedulePushNotification**
 Input Parameter(s)
